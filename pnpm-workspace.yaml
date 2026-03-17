@@ -1,0 +1,26 @@
+packages:
+  - packages/*
+
+catalogMode: prefer
+
+savePrefix: ''
+
+catalog:
+  '@types/node': 24.12.0
+  typescript: 5.9.3
+  vite-plus: 0.1.12
+  vite: npm:@voidzero-dev/vite-plus-core@0.1.12
+  vitest-sonar-reporter: 3.0.0
+  vitest: npm:@voidzero-dev/vite-plus-test@0.1.12
+
+peerDependencyRules:
+  allowAny:
+    - vite
+    - vitest
+  allowedVersions:
+    vite: '*'
+    vitest: '*'
+
+ignoreWorkspaceRootCheck: true
+
+linkWorkspacePackages: true

@@ -1,0 +1,15 @@
+{
+  "name": "some-package",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "keywords": [],
+  "type": "module",
+  "scripts": {
+    "lint": "vp lint"
+  },
+  "devDependencies": {
+    "vite-plus": "catalog:",
+    "@types/node": "catalog:"
+  }
+}
