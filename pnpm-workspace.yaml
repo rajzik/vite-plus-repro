@@ -3,12 +3,14 @@ packages:
 
 catalogMode: prefer
 
-savePrefix: ''
+savePrefix: ""
 
 catalog:
-  '@types/node': 24.12.0
+  "@types/node": 24.12.0
   typescript: 5.9.3
   vite-plus: 0.1.12
+  tsdown: 0.21.4
+  oxfmt: 0.41.0
   vite: npm:@voidzero-dev/vite-plus-core@0.1.12
   vitest-sonar-reporter: 3.0.0
   vitest: npm:@voidzero-dev/vite-plus-test@0.1.12
@@ -18,8 +20,8 @@ peerDependencyRules:
     - vite
     - vitest
   allowedVersions:
-    vite: '*'
-    vitest: '*'
+    vite: "*"
+    vitest: "*"
 
 ignoreWorkspaceRootCheck: true
 

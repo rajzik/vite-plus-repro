@@ -6,7 +6,12 @@
     "lint": {
       "dependsOn": ["^lint"],
       "outputs": [],
-      "cache": false
-    }
-  }
+      "cache": false,
+    },
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**"],
+      "cache": true,
+    },
+  },
 }

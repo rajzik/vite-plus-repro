@@ -7,6 +7,7 @@
   "type": "module",
   "scripts": {
     "lint": "turbo run lint --continue",
+    "build": "turbo run build",
     "turbo": "turbo"
   },
   "devDependencies": {
